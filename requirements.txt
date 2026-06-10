@@ -1,0 +1,30 @@
+# Data Warehouse and Manipulation
+duckdb
+pandas
+pyarrow
+
+# Local Cloud (S3/MinIO) Connection
+boto3
+s3fs
+
+# MLOps and Tracking (Stable for 3.12)
+mlflow
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Orchestration
+prefect
+
+# API and Deployment
+fastapi
+prometheus-client
+uvicorn
+pydantic
+
+# Testing
+pytest
+
+# Utilities
+python-dotenv

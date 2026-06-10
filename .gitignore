@@ -1,0 +1,32 @@
+# Virtual Env
+.venv/
+venv/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Data
+data/
+
+# Models
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# IDE
+.vscode/
+.idea/

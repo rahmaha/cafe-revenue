@@ -1,0 +1,2 @@
+So, for the dataset actually from kaggle (https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training)
+that's the link and I upload it on bucket on minio. So, there's no local copy in this folder.

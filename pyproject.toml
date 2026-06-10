@@ -1,0 +1,12 @@
+[project]
+name = "cafe-revenue"
+version = "0.1.0"
+description = "Cafe revenue MLOps project"
+authors = [
+  { name = "Rahma Hayuning Astuti" }
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
